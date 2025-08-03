@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\WED C# Th\u01B0\u01A1ng M\u1EA1i \u0110i\u1EC7n T\u1EED\\ThongTinCaNhanMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E61BB4EE-7DB4-4C23-9D5F-1416ACAFACAB}|ThongTinCaNhanMVC\\ThongTinCaNhanMVC.csproj|d:\\wed c# th\u01B0\u01A1ng m\u1EA1i \u0111i\u1EC7n t\u1EED\\thongtincanhanmvc\\thongtincanhanmvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E61BB4EE-7DB4-4C23-9D5F-1416ACAFACAB}|ThongTinCaNhanMVC\\ThongTinCaNhanMVC.csproj|solutionrelative:thongtincanhanmvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 323,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\WED C# Th\u01B0\u01A1ng M\u1EA1i \u0110i\u1EC7n T\u1EED\\ThongTinCaNhanMVC\\ThongTinCaNhanMVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ThongTinCaNhanMVC\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\WED C# Th\u01B0\u01A1ng M\u1EA1i \u0110i\u1EC7n T\u1EED\\ThongTinCaNhanMVC\\ThongTinCaNhanMVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ThongTinCaNhanMVC\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAByAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-03T11:44:10.739Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
